@@ -10,7 +10,7 @@ If you believe you have found a security vulnerability in any Amurot repository 
 
 Please **do not** report security vulnerabilities through public GitHub issues.
 
-Instead, please send an email to **security@amurot.com** or **bhaskar@amurot.com** with:
+Instead, please send an email to **support@amurot.com** with:
 1. A description of the vulnerability
 2. Steps to reproduce the issue
 3. Any proof-of-concept code or affected components
